@@ -4,7 +4,7 @@ Hackathon: Cloud9 x JetBrains "Sky's The Limit" Hackathon 2026 (cloud9.devpost.c
 Deadline: 12 Jan 2027, 11:00 PST (20:00 Polish time, CET)
 Entrant: Krzysztof Michalak (solo)
 
-Only the YouTube link is still open (upload needs a browser).
+All links are filled in.
 
 ---
 
@@ -25,7 +25,7 @@ python, pandas, scikit-learn, numpy, react, typescript, vite, playwright, pychar
 - Source code: https://github.com/IronCodeTrade/attrition
 
 ## Video demo link
-[FILL: YouTube URL, Public, final.mp4 2:34 with English subtitles from final.srt]
+https://youtu.be/lEjsJthIpIc
 
 ## Image gallery
 docs/screenshots/scout.png, pools.png, planner.png, prep.png, method.png (1600x1000, no GRID data)

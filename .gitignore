@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Node
+web/node_modules/
+web/dist/
+# Raw API cache (re-download with pipeline/fetch_leaguepedia.py)
+data/raw/
+# GRID hackathon data and anything derived from it: licensed for the hackathon only, never commit
+stl-hackathon-2026-grid-starter/
+*.jsonl.zst
+*.jsonl
+web/public/local/
+grid_cache/
+# IDE: keep shared project settings, drop personal state
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/dataSources.local.xml
+# Misc
+.DS_Store
+.vercel
+*.log

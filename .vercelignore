@@ -1,0 +1,4 @@
+web/public/local
+web/node_modules
+data/raw
+.venv

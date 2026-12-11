@@ -14,7 +14,7 @@ Attrition helps a coaching staff prepare a **whole Fearless series**, not a sing
 
 Every insight shows its evidence (for example "49/96 games"), so coaches can judge how strong a pattern is.
 
-**Live demo:** see the Devpost page (static site, no login).
+**Live demo:** https://attrition-fearless.vercel.app (static site, no login)
 
 ## Data
 

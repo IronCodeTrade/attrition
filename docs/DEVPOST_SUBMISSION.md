@@ -21,7 +21,7 @@ Category 2 (LoL): Macro Scouting & Draft Management System
 python, pandas, scikit-learn, numpy, react, typescript, vite, playwright, pycharm, jetbrains, leaguepedia, grid, data-dragon, vercel
 
 ## Try it out (links)
-- Live demo: [FILL: Vercel production URL]
+- Live demo: https://attrition-fearless.vercel.app
 - Source code: [FILL: public GitHub repository URL]
 
 ## Video demo link

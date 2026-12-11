@@ -4,7 +4,7 @@ Hackathon: Cloud9 x JetBrains "Sky's The Limit" Hackathon 2026 (cloud9.devpost.c
 Deadline: 12 Jan 2027, 11:00 PST (20:00 Polish time, CET)
 Entrant: Krzysztof Michalak (solo)
 
-Fields marked [FILL] need a URL that exists only after the confirmation step.
+Only the YouTube link is still open (upload needs a browser).
 
 ---
 
@@ -22,7 +22,7 @@ python, pandas, scikit-learn, numpy, react, typescript, vite, playwright, pychar
 
 ## Try it out (links)
 - Live demo: https://attrition-fearless.vercel.app
-- Source code: [FILL: public GitHub repository URL]
+- Source code: https://github.com/IronCodeTrade/attrition
 
 ## Video demo link
 [FILL: YouTube URL, Public, final.mp4 2:34 with English subtitles from final.srt]
@@ -71,7 +71,7 @@ Live GRID series state during a match day, scrim data import, per-patch champion
 PyCharm 2026.3 (Community/free): project with shared run configurations, a committed inspection profile and headless code inspection (inspect.sh) on the Python pipeline, plus the unit-test runner. The inspections caught a variable-shadowing bug that crashed dataset builds. See AI_SHOWCASE.md in the repository.
 
 ## Bonus / AI showcase link (if a field exists)
-[FILL: GitHub URL]/blob/main/AI_SHOWCASE.md
+https://github.com/IronCodeTrade/attrition/blob/main/AI_SHOWCASE.md
 
 ## Data sources & licences (if asked)
 Leaguepedia (CC BY-SA 3.0), with attribution in the app. GRID official hackathon data, used locally under the hackathon licence and not redistributed. Riot Data Dragon images under Riot's Legal Jibber Jabber policy. Attrition isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties.
